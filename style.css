@@ -110,33 +110,31 @@ main{
 
 .ups-Base{
     display: grid;
-    grid-template-columns: repeat(auto-fit, minmax(50px, 1fr));
+    grid-template-columns: 50px 50px;
     grid-auto-rows: 50px;
     gap: .5em;
     overflow:hidden;
     justify-content: start;
-    label{
-        align-self: center;
-        text-align: right;
-        width: auto;
-        color: red;
-    }
-    button{
-        background-color: rgb(182, 0, 0);
-        color: gray;
-        border: 2px  solid white;
-        width: auto;
-        border-radius: 10px;
-        box-shadow: 0px 3px 10px 0px rgba(0, 0, 0, 0.45);
-        padding: 10px;
-        font-weight: bold;
-        
-    }
-    .btn-ativo{
-        background-color: aqua;
-        color: black;
-    }
+
 }
+
+.upb-button{
+    background-color: transparent;
+    border: 0;
+    width: 40px;
+    height: 40px;
+    position: relative;
+    cursor: pointer;
+    padding: 0;
+    display: grid;
+}
+
+.upb-fundo, .upb-icone{
+    width: 50px;
+    position: absolute;
+}
+
+
 .Dados{
     display: grid;
     grid-template-columns: auto;
