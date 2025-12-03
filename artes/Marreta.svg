@@ -1,0 +1,15 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="128" height="128" viewBox="0 0 64 64">
+    <defs>
+        <style>
+            .cls-1{fill:#d88c30;}
+            .cls-2{fill:#a05d05;}
+            .cls-3{fill:#b77023;}
+        </style>
+    </defs>
+    <g transform="translate(20 0) scale(0.25)">
+        <path class="cls-1" d="M37.44.94,58.53,39.39,25.86,57.3C19.72,60.67,10,54.79,4.21,44.17s-5.57-22,.56-25.32Z"/>
+        <ellipse class="cls-2" cx="47.98" cy="20.17" rx="12.67" ry="21.93" transform="translate(-3.79 25.55) rotate(-28.74)"/>
+        <rect class="cls-3" x="50.05" y="46.07" width="7.44" height="57.97" transform="translate(-29.47 35.1) rotate(-28.74)"/>
+        <polygon class="cls-2" points="70.96 98.68 73.08 95.27 46.15 46.18 43.09 47.85 70.96 98.68"/>
+    </g>
+</svg>

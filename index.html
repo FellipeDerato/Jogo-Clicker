@@ -1,0 +1,59 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Marreta o Bixo</title>
+    <link rel="stylesheet" href="style.css">
+    <script src="app.js" defer></script>
+</head>
+<body>
+    <main> 
+        <div class="Dados">
+            <h1>Marreta o Bixo!</h1>
+            <table class="dados">
+                <tr>
+                    <th>Moedas: </th>
+                    <td id="total">0</td>
+                </tr>
+                <tr>
+                    <th>MPS: </th>
+                    <td id="cps">0</td>
+                </tr>
+                <tr>
+                    <th>Força: </th>
+                    <td id="power">1</td>
+                </tr>
+            </table>
+        </div>
+        <div class="Area-Topera">
+            <Button id="Butao" onclick="ClicoButao()">
+                <img draggable="false" class="topera" src="artes\Topera.svg" alt="Topeira">
+            </Button>
+            <div class="Grass">
+                <img draggable="false" src="artes/Grama.svg" alt="Grama">
+                <img draggable="false" src="artes/Grama.svg" alt="Grama">
+                <img draggable="false" src="artes/Grama.svg" alt="Grama">
+                <img draggable="false" src="artes/Grama.svg" alt="Grama">
+                <img draggable="false" src="artes/Grama.svg" alt="Grama">
+            </div>
+        </div>
+        <div class="Upgrades">
+            
+            <div class="ups-Base">
+                
+                <button class="btn-ativo" id="Preco-Aditive-Button" onclick="UpAditivo()"></button>
+                
+                <button class="btn-ativo" id="Preco-Multiply-Button"  onclick="UpMultiplicativo()">Clicks x 0.1</button>
+                
+                
+            </div>
+            <div class="ups-Estruturas">
+                <button class="btn-ativo" id="Preco-CPS-Button"  onclick="UpClickPorSegundo()">Clicks por segundo + 1</button>
+            </div>
+        </div>
+        
+    </main>
+    
+</body>
+</html>

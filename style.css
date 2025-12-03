@@ -1,0 +1,154 @@
+@import url(https://fonts.googleapis.com/css2?family=Montserrat:ital,wght@0,100..900;1,100..900&family=Open+Sans:ital,wght@0,300..800;1,300..800&family=Zalando+Sans:ital,wght@0,200..900;1,200..900&display=swap);
+
+:root{
+    --translateXButao: 0px;
+    --translateYButao: 0px;
+}
+
+*{
+    padding: 0;
+    margin: 0;
+}
+
+body{
+    font-family: "Montserrat";
+    background-color: aquamarine;
+    height: 100vh;
+    overflow: hidden;
+}
+
+main{
+    display: grid;
+    grid-template-columns: minmax(150px, 400px) minmax(300px, 1fr) minmax(150px, 400px);
+}
+
+.Dados, .Upgrades{
+    background-color: rgb(156, 98, 23);
+    align-items: center;
+    text-align: center;
+    
+    box-shadow: 0px 5px 10px 0px rgba(0, 0, 0, 0.226);
+    z-index: 3;
+}
+.Dados{
+    border-radius: 0px 20px 20px 0px;
+    border-right: 10px solid rgb(112, 45, 0);
+    box-shadow: inset 15px 0px 30px 5px rgba(72, 0, 7, 0.416);
+}
+.Upgrades{
+    border-radius: 20px 0px 0px 20px;
+    border-left: 10px solid rgb(112, 45, 0);
+    box-shadow: inset -15px 0px 30px 5px rgba(56, 0, 6, 0.416);
+    display: grid;
+    grid-template-columns: auto;
+    grid-template-rows: 1fr 2fr;
+}
+
+.Area-Topera{
+    display: grid;
+    grid-template-rows: 2000px 1fr;
+    justify-items: center;
+    height: 100vh;
+    
+}
+
+.Grass{
+    user-select: none;   
+    z-index: 2;
+    align-self: end; 
+    justify-self: center;
+    position: absolute;
+    display: grid;
+    grid-template-columns: minmax(500px, 300px) minmax(500px, 300px) minmax(500px, 300px) minmax(500px, 300px) minmax(500px, 300px);
+}
+
+
+.topera{
+    width: 200px;
+}
+
+#Butao{
+    z-index: 1;
+    align-self: end;
+    justify-self: center;
+    position: absolute;
+    min-width: 200px;
+    max-width: 500px;
+    margin-bottom: 5px;
+    background-color: transparent;
+    border: 0;
+    cursor: url('artes/Marreta.svg') 32 32,  auto;
+    transform: translate(var(--translateXButao), var(--translateYButao));
+}
+#Butao:hover {
+    transform: translate(var(--translateXButao), var(--translateYButao)) scale(1.05);
+}
+#Butao:active {
+    cursor: url('artes/MarretaAtiva.svg') 32 32, auto;
+    transform: translate(var(--translateXButao), var(--translateYButao)) scale(1.1);
+}
+
+@keyframes ToperaSobe {
+  0% { --translateYButao: 160px; }
+  16.67% { --translateYButao: 106.67px; }
+  33.33% { --translateYButao: 53.33px; }
+  50% { --translateYButao: 0px; }
+  66.67% { --translateYButao: -53.33px; }
+  83.33% { --translateYButao: -106.67px; }
+  100% { --translateYButao: -160px; }
+}
+@keyframes ToperaDesce {
+  0% { --translateYButao: -160px; }
+  16.67% { --translateYButao: -106.67px; }
+  33.33% { --translateYButao: -53.33px; }
+  50% { --translateYButao: 0px; }
+  66.67% { --translateYButao: 53.33px; }
+  83.33% { --translateYButao: 106.67px; }
+  100% { --translateYButao: 160px;}
+}
+
+
+.ups-Base{
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(50px, 1fr));
+    grid-auto-rows: 50px;
+    gap: .5em;
+    overflow:hidden;
+    justify-content: start;
+    label{
+        align-self: center;
+        text-align: right;
+        width: auto;
+        color: red;
+    }
+    button{
+        background-color: rgb(182, 0, 0);
+        color: gray;
+        border: 2px  solid white;
+        width: auto;
+        border-radius: 10px;
+        box-shadow: 0px 3px 10px 0px rgba(0, 0, 0, 0.45);
+        padding: 10px;
+        font-weight: bold;
+        
+    }
+    .btn-ativo{
+        background-color: aqua;
+        color: black;
+    }
+}
+.Dados{
+    display: grid;
+    grid-template-columns: auto;
+
+    tr{
+        th{
+            text-align: right; 
+            padding-right: 15px;
+        }
+        td{
+            text-align: left;
+        }
+    }
+    
+}
