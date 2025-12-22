@@ -1,5 +1,5 @@
 let MainClicks = 0
-
+ //teste
 
 let clickaditive = 0
 let clickmultplyer = 1
